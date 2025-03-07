@@ -38,7 +38,7 @@ There are several different ways to create or modify AppLocker Rules. You can us
 4.  Click **Create**.
 
 # Edit AppLocker Rules
-The **Properties** dialog box displays several different tabs based on the primary condition of the rile. A rule with a *publisher* primary condition includes the **General**, **Publisher**, and **Exception** tabs. A rule with a *path* primary condition includes the **General**, **Path**, and **Exceptions** tabs. A rule with the *file hash* primary condition includes the **General** and **File Hash** tabs. The **Exceptions** tab is not displayed for rules with a primary condition set to *file hash*. 
+The **Properties** dialog box displays several different tabs based on the primary condition of the file. A rule with a *publisher* primary condition includes the **General**, **Publisher**, and **Exception** tabs. A rule with a *path* primary condition includes the **General**, **Path**, and **Exceptions** tabs. A rule with the *file hash* primary condition includes the **General** and **File Hash** tabs. The **Exceptions** tab is not displayed for rules with a primary condition set to *file hash*. 
 
 It is not recommended to edit the AppLocker rule collection while it is being enforced in Group Policy since making changes to live policies may result in unexpected behaviors. THe following sections explain the details on each tab:
 
