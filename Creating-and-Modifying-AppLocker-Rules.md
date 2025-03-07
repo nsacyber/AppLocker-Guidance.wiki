@@ -45,27 +45,27 @@ It is not recommended to edit the AppLocker rule collection while it is being en
 ### General Tab
 On the General Tab, administrators can change the name, description, action (bewteen Allow or Deny), and/or user or group to which the rule applies.
 
-     ![Rule Properties](https://github.com/user-attachments/assets/b91c79a5-8a8b-4175-964a-fe518951109d)
+![Rule Properties](https://github.com/user-attachments/assets/f5c5d7a7-57f2-4e55-8f2b-afab4163039c)
 
 ### Publisher Tab
 The publisher tab is only available for rules that have publisher conditions. On the Publisher tab, administrators can modify the publisher name, the product name, the file name, and or the file version to which the rule may apply.
 
-     ![Publisher tab](https://github.com/user-attachments/assets/4c342283-acfc-4d06-93e9-a0b2dcac2410)
+![Publisher tab](https://github.com/user-attachments/assets/4c342283-acfc-4d06-93e9-a0b2dcac2410)
 
 ### Path Tab
 The Path tab is only available for rules that have path conditions. On the Path tab, administrators can change the file or folder to which a rule applies.
 
-     ![Path Tab for Path Rule Properties](https://github.com/user-attachments/assets/ba46990a-b72f-4578-8b30-3437e792cc70)
+![Path Tab for Path Rule Properties](https://github.com/user-attachments/assets/ba46990a-b72f-4578-8b30-3437e792cc70)
 
 ### File Hash Tab
 The File Hash tab is available when File Hash is selected as the rule condition. On the File Hash tab, adminstrators can add, remove, or change the file(s) that are affected by the rule.
 
-     ![File Hash Tab in File Hash Properties](https://github.com/user-attachments/assets/df81a238-3b73-4d26-93c3-58a90d6a42d3)
+![File Hash Tab in File Hash Properties](https://github.com/user-attachments/assets/df81a238-3b73-4d26-93c3-58a90d6a42d3)
 
 ### Exceptions Tab
 On the Exceptions tab, administrators can add or edit file or folders that are excluded from the respective rule. As mentioned before, the Exception tab is not available for File Hash rules.
 
-     ![Exceptions Tab](https://github.com/user-attachments/assets/ef038946-8f67-401a-b5f6-9680e9086b03)
+![Exceptions Tab](https://github.com/user-attachments/assets/ef038946-8f67-401a-b5f6-9680e9086b03)
 
 ## Editing Publisher Rules
 To edit publisher rules:
