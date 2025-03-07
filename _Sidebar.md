@@ -1,4 +1,4 @@
-### _AppLocker Guidance_
+### _AppLocker Guidance Wiki_
 
 - [[Home]]
 - [[Importing the AppLocker Starter Policy]]
