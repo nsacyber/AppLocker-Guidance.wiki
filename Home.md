@@ -14,8 +14,7 @@ For the past several years, Living Off the Land techniques have been seeing an i
 ## [[Importing the AppLocker Starter Policy]]
 Importing the starter policy file will automatically enable the DLL rule collection and configure it for auditing. Refer to Enabling the DLL Rule Collection.
 
-### [[Starter Rules]]
-This section details the rules that are present within the starter policy.
+* [[Starter Rules]] - This section details the rules that are present within the starter policy.
 
 ## [[Enabling the DLL Rule Collection]]
 Instructions for manually enabling the DLL rule collection.
