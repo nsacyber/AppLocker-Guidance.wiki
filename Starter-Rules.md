@@ -21,10 +21,13 @@ This section details the rules that are present within the starter policy.
  | Exception to the preceding rule | | | Path Exception | %WINDIR%\Tasks\\* |
  | Exception to the preceding rule | | | Path Exception | %WINDIR%\Temp\\* |
  | Exception to the preceding rule | | | Path Exception | %WINDIR%\tracing\\* |
+ | Exception to the preceding rule<sup>1</sup> | | | Path Exception | %WINDIR%\tracing:* |
  | Allow Administrators to execute all files | Allow | BUILTIN\Administrators | Path | \* |
- | cmd.exe...<sup>1</sup> | Deny | Everyone | Publisher | \<FilePublisherCondition Publisher Name="O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US" ProductName="MICROSOFT (r) WINDOWS (r)" BinaryName="CMD.EXE"\> \<BinaryVersionRange LowSection=\* HighSection=\*/\> |
+ | cmd.exe...<sup>2</sup> | Deny | Everyone | Publisher | \<FilePublisherCondition Publisher Name="O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US" ProductName="MICROSOFT (r) WINDOWS (r)" BinaryName="CMD.EXE"\> \<BinaryVersionRange LowSection=\* HighSection=\*/\> |
 
- 1 This rule serves as an example rule to show what a LOLBAS Deny rule for exes would look like
+ 1 This rule serves as an example rule to block ADS execution from path
+
+ 2 This rule serves as an example rule to show what a LOLBAS Deny rule for exes would look like
 
  # Starter Installer Rules
  | Rule Name | Action | User or Group | Condition Type | Condition/Exception Value |
@@ -54,9 +57,9 @@ This section details the rules that are present within the starter policy.
  | Exception to the preceding rule | | | Path Exception | %WINDIR%\Temp\\* |
  | Exception to the preceding rule | | | Path Exception | %WINDIR%\tracing\\* |
  | Allow Administrators to execute all files | Allow | BUILTIN\Administrators | Path | \* |
- | pubprn.vbs...<sup>2</sup> | Deny | Everyone | Hash | <FileHash Type="SHA256" Data=0x25... SourceFileName="pubprn.vbs" SourceFileLength="36884"> |
+ | pubprn.vbs...<sup>3</sup> | Deny | Everyone | Hash | <FileHash Type="SHA256" Data=0x25... SourceFileName="pubprn.vbs" SourceFileLength="36884"> |
 
- 2 This rule serves as an example rule to show what a LOLBAS Deny rule for scripts would look like
+ 3 This rule serves as an example rule to show what a LOLBAS Deny rule for scripts would look like
 
 # Starter DLL Rules
  | Rule Name | Action | User or Group | Condition Type | Condition/Exception Value |
@@ -80,9 +83,9 @@ This section details the rules that are present within the starter policy.
  | Exception to the preceding rule | | | Path Exception | %WINDIR%\Temp\\* |
  | Exception to the preceding rule | | | Path Exception | %WINDIR%\tracing\\* |
  | Allow Administrators to execute all files | Allow | BUILTIN\Administrators | Path | \* |
- | mshtml.dll...<sup>3</sup> | Deny | Everyone | Publisher | stuff here |
+ | mshtml.dll...<sup>4</sup> | Deny | Everyone | Publisher | stuff here |
 
- 3 This rule serves as an example rule to show what a LOLBAS Deny rule for DLLs would look like
+ 4 This rule serves as an example rule to show what a LOLBAS Deny rule for DLLs would look like
 
  # Rules Targeting Administrators
 It is recommended that users with adminsitrative privilieges only log in as an adminstrator when administrator tasks are performed. The administrative accounts should not be used while browsing the web or reading emails. Therefore, a non-administrative account should be created for everyday tasks for internet and email usage. The settings in the table below are the recommended generic AppLocker rules for preventing administrators from easily browsing the internet and reading email with administrative credentials. (Modify the policy to deny access to whichever web browsers and email clients that are applicable to your organization.)
